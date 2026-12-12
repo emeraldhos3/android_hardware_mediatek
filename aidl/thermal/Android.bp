@@ -1,5 +1,6 @@
 cc_binary {
     name: "android.hardware.thermal-service.mediatek",
+    enabled: false,
     srcs: [
         "service.cpp",
         "Thermal.cpp",
@@ -66,12 +67,14 @@ cc_binary {
 
 vintf_fragment {
     name: "android.hardware.thermal-service.mediatek.xml",
+    enabled: false,
     src: "android.hardware.thermal-service.mediatek.xml",
     vendor: true,
 }
 
 sh_binary {
     name: "thermal_symlinks_mediatek",
+    enabled: false,
     src: "init.thermal.symlinks.sh",
     vendor: true,
     init_rc: [
