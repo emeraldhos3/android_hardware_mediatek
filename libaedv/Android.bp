@@ -6,11 +6,13 @@
 cc_library_shared {
     name: "libaedv",
     vendor: true,
+    enabled: false,
     srcs: ["aee.c"],
 }
 
 cc_library_shared {
     name: "libladder",
     vendor: true,
+    enabled: false,
     srcs: ["libladder.cpp"],
 }
